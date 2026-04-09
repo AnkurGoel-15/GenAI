@@ -1,0 +1,5 @@
+Working free hugging face model
+
+Text generation
+openai/gpt-oss-20b
+meta-llama/Meta-Llama-3-8B-Instruct

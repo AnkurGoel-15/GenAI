@@ -1,0 +1,10 @@
+{
+    "title": "studen",
+    "description": "schema bou students",
+    "type": "object",
+    "properties": {
+        "name": "string",
+        "age": "integer"
+    },
+    "required":["name"]
+}

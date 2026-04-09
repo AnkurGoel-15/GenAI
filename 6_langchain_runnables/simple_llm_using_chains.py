@@ -1,0 +1,22 @@
+from langchain_openai import OpenAI
+from langchain.chains import LLMChain
+from langchain_core.prompts import PromptTemplate
+
+# Load the LLM (GPT-3.5)
+llm = OpenAI(model_name="gpt-3.5-turbo", temperature=0.7)
+
+# Create a Prompt Template
+prompt = PromptTemplate(
+    input_variables=["topic"],
+    template="Suggest a catchy blog title about {topic}"
+)
+
+# Create an LLM Chain
+chain = LLMChain(llm=llm, prompt=prompt)
+
+# Run the chain with a specific topic
+topic = input("Enter a topic: ")
+result = chain.run(topic)
+
+# Print the output
+print("Generated Blog Title: ", result)
